@@ -1,0 +1,750 @@
+{
+  "institutions": {
+    "police": [
+      "Police",
+      "پولیس",
+      "thana",
+      "تھانہ",
+      "polis",
+      "pulis",
+      "sho",
+      "police station",
+      "thana police",
+      "investigation officer",
+      "پولیس اسٹیشن"
+    ],
+    "courts": [
+      "Courts",
+      "عدالت",
+      "court",
+      "adalat",
+      "kachehri",
+      "کچہری",
+      "district court",
+      "session court",
+      "magistrate court"
+    ],
+    "government": [
+      "Government offices",
+      "سرکاری دفاتر",
+      "sarkari daftar",
+      "government office",
+      "public office",
+      "government department",
+      "سرکاری دفتر",
+      "سرکاری محکمہ"
+    ],
+    "education": [
+      "Schools, colleges, universities",
+      "تعلیمی ادارے",
+      "school",
+      "college",
+      "university",
+      "اسکول",
+      "کالج",
+      "یونیورسٹی",
+      "government school",
+      "government college",
+      "public school",
+      "school office",
+      "سرکاری اسکول",
+      "سرکاری کالج"
+    ],
+    "hospital": [
+      "Hospitals",
+      "ہسپتال",
+      "hospital",
+      "aspatal",
+      "haspatal",
+      "اسپتال",
+      "doctor",
+      "ڈاکٹر",
+      "clinic",
+      "government hospital",
+      "public hospital",
+      "patient",
+      "mareez",
+      "سرکاری ہسپتال",
+      "سرکاری اسپتال"
+    ],
+    "fbr": [
+      "FBR / Tax office",
+      "ایف بی آر / ٹیکس دفتر",
+      "fbr",
+      "tax",
+      "ٹیکس",
+      "income tax",
+      "ایف بی آر",
+      "tax office",
+      "sales tax",
+      "customs",
+      "taxpayer",
+      "taxpayer rights",
+      "ٹیکس دفتر",
+      "محکمہ ٹیکس"
+    ],
+    "nadra": [
+      "NADRA",
+      "نادرا",
+      "cnic",
+      "شناختی کارڈ",
+      "shanakhti card",
+      "id card",
+      "b form",
+      "nadra office",
+      "cnic office",
+      "identity card",
+      "smart card",
+      "family registration certificate",
+      "نادرا دفتر"
+    ],
+    "prison": [
+      "Prisons",
+      "جیل",
+      "jail",
+      "qaid",
+      "قید",
+      "jail office",
+      "qaid khana",
+      "جیل خانہ"
+    ],
+    "land": [
+      "Land and revenue office",
+      "محکمہ مال / زمین",
+      "land",
+      "patwari",
+      "پٹواری",
+      "zameen",
+      "زمین",
+      "fard",
+      "registry",
+      "property",
+      "patwari office",
+      "revenue office",
+      "tehsil office",
+      "jamabandi",
+      "mutation",
+      "انتقال",
+      "فرد"
+    ],
+    "dc": [
+      "DC / AC office",
+      "ڈی سی / اے سی دفتر",
+      "dc",
+      "ac",
+      "deputy commissioner",
+      "assistant commissioner",
+      "ڈپٹی کمشنر",
+      "deputy commissioner office",
+      "assistant commissioner office",
+      "district administration",
+      "ڈپٹی کمشنر دفتر",
+      "اسسٹنٹ کمشنر دفتر"
+    ],
+    "municipal": [
+      "Municipal office",
+      "بلدیہ",
+      "municipal",
+      "baldia",
+      "tma",
+      "union council",
+      "یونین کونسل",
+      "birth certificate",
+      "municipal corporation",
+      "town committee",
+      "waste management",
+      "بلدیاتی دفتر"
+    ],
+    "electricity": [
+      "Electricity",
+      "بجلی",
+      "electricity",
+      "bijli",
+      "wapda",
+      "واپڈا",
+      "lesco",
+      "pesco",
+      "iesco",
+      "meter",
+      "electricity bill",
+      "meter reading",
+      "overbilling",
+      "load shedding",
+      "بجلی بل",
+      "میٹر"
+    ],
+    "gas": [
+      "Gas",
+      "گیس",
+      "gas",
+      "sui gas",
+      "sngpl",
+      "ssgc",
+      "gas bill",
+      "gas meter",
+      "gas connection",
+      "گیس بل",
+      "گیس کنکشن"
+    ],
+    "water": [
+      "Water and sanitation",
+      "پانی",
+      "water",
+      "pani",
+      "wasa",
+      "sewerage",
+      "water bill",
+      "water connection",
+      "sewerage complaint",
+      "پانی کا بل",
+      "واٹر سپلائی"
+    ],
+    "labour": [
+      "Labour office",
+      "محکمہ محنت",
+      "labour",
+      "labor",
+      "mazdoor",
+      "مزدور",
+      "salary",
+      "tankhwah",
+      "تنخواہ",
+      "worker rights",
+      "wages",
+      "minimum wage",
+      "workplace injury",
+      "مزدور کے حقوق",
+      "اجرت"
+    ],
+    "welfare": [
+      "Social welfare",
+      "سماجی بہبود",
+      "social welfare",
+      "bisp",
+      "benazir",
+      "زکوٰۃ",
+      "zakat",
+      "benazir income support",
+      "financial assistance",
+      "social assistance",
+      "بے نظیر انکم سپورٹ"
+    ],
+    "immigration": [
+      "Immigration (FIA)",
+      "امیگریشن",
+      "immigration",
+      "fia",
+      "airport",
+      "fia immigration",
+      "airport immigration",
+      "immigration counter",
+      "امیگریشن کاؤنٹر"
+    ],
+    "passport": [
+      "Passport office",
+      "پاسپورٹ دفتر",
+      "passport",
+      "پاسپورٹ",
+      "passport office",
+      "passport renewal",
+      "passport delay",
+      "پاسپورٹ تجدید"
+    ],
+    "excise": [
+      "Excise and taxation",
+      "ایکسائز",
+      "excise",
+      "vehicle registration",
+      "number plate",
+      "vehicle token tax",
+      "vehicle transfer",
+      "motor registration",
+      "گاڑی رجسٹریشن",
+      "ٹوکن ٹیکس"
+    ],
+    "agriculture": [
+      "Agriculture",
+      "زراعت",
+      "agriculture",
+      "zarat",
+      "kisan",
+      "کسان",
+      "agriculture extension",
+      "fertilizer subsidy",
+      "seed subsidy",
+      "کسان سہولت"
+    ],
+    "transport": [
+      "Transport and traffic",
+      "ٹرانسپورٹ",
+      "transport",
+      "driving license",
+      "traffic",
+      "challan",
+      "چالان",
+      "route permit",
+      "public transport",
+      "driving licence",
+      "روٹ پرمٹ",
+      "ڈرائیونگ لائسنس"
+    ],
+    "post": [
+      "Pakistan Post",
+      "ڈاک خانہ",
+      "post office",
+      "dak khana",
+      "postal complaint",
+      "parcel",
+      "registered post",
+      "dak",
+      "پارسل",
+      "رجسٹرڈ ڈاک"
+    ],
+    "fia": [
+      "FIA",
+      "ایف آئی اے",
+      "Federal Investigation Agency",
+      "federal investigation",
+      "fia office",
+      "immigration investigation"
+    ],
+    "traffic_police": [
+      "Traffic police",
+      "ٹریفک پولیس",
+      "traffic police",
+      "traffic warden",
+      "challan",
+      "traffic challan",
+      "driving fine",
+      "traffic office"
+    ],
+    "rescue": [
+      "Rescue 1122",
+      "ریسکیو 1122",
+      "rescue 1122",
+      "rescue",
+      "ambulance",
+      "emergency rescue",
+      "1122"
+    ],
+    "prosecution": [
+      "Prosecution department",
+      "محکمہ استغاثہ",
+      "prosecution",
+      "prosecutor",
+      "sarkari wakeel"
+    ],
+    "legal_aid": [
+      "Legal aid",
+      "مفت قانونی امداد",
+      "legal aid",
+      "free lawyer",
+      "muft wakeel",
+      "قانونی مدد"
+    ],
+    "election": [
+      "Election Commission",
+      "الیکشن کمیشن",
+      "election commission",
+      "ecp",
+      "voter registration",
+      "vote office"
+    ],
+    "union_council": [
+      "Union Council",
+      "یونین کونسل",
+      "union council",
+      "uc office",
+      "birth certificate",
+      "death certificate",
+      "nikah registration",
+      "divorce registration"
+    ],
+    "cantonment": [
+      "Cantonment Board",
+      "کنٹونمنٹ بورڈ",
+      "cantonment board",
+      "cantt board",
+      "cantonment office"
+    ],
+    "cda_development": [
+      "Development authority",
+      "ترقیاتی ادارہ",
+      "cda",
+      "lda",
+      "rda",
+      "gda",
+      "development authority",
+      "building control"
+    ],
+    "public_service_commission": [
+      "Public Service Commission",
+      "پبلک سروس کمیشن",
+      "fpsc",
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "public service commission"
+    ],
+    "information_commission": [
+      "Information Commission",
+      "انفارمیشن کمیشن",
+      "pakistan information commission",
+      "information commission",
+      "rti commission"
+    ],
+    "ombudsman": [
+      "Ombudsman",
+      "محتسب",
+      "ombudsman",
+      "mohtasib",
+      "wafaqi mohtasib",
+      "provincial ombudsman"
+    ],
+    "human_rights": [
+      "Human Rights Department",
+      "محکمہ انسانی حقوق",
+      "human rights",
+      "human rights department",
+      "حقوق انسانی"
+    ],
+    "child_protection": [
+      "Child Protection",
+      "چائلڈ پروٹیکشن",
+      "child protection",
+      "child protection unit",
+      "بچوں کا تحفظ"
+    ],
+    "food_authority": [
+      "Food Authority",
+      "فوڈ اتھارٹی",
+      "food authority",
+      "food safety",
+      "food inspector",
+      "پنجاب فوڈ اتھارٹی"
+    ],
+    "consumer_protection": [
+      "Consumer Protection",
+      "صارف تحفظ",
+      "consumer court",
+      "consumer protection",
+      "صارف عدالت"
+    ],
+    "irrigation": [
+      "Irrigation Department",
+      "محکمہ آبپاشی",
+      "irrigation",
+      "abpashi",
+      "canal office",
+      "نہری پانی"
+    ],
+    "forest_wildlife": [
+      "Forest and Wildlife",
+      "محکمہ جنگلات و جنگلی حیات",
+      "forest department",
+      "wildlife department",
+      "janglaat",
+      "جنگلات",
+      "wildlife"
+    ],
+    "environment": [
+      "Environment Protection Agency",
+      "ماحولیاتی تحفظ کا ادارہ",
+      "epa",
+      "environment protection",
+      "environment department",
+      "ماحولیات"
+    ],
+    "railway": [
+      "Pakistan Railways",
+      "پاکستان ریلوے",
+      "railway",
+      "train",
+      "railway station",
+      "پاکستان ریلویز"
+    ],
+    "civil_aviation": [
+      "Civil Aviation Authority",
+      "سول ایوی ایشن",
+      "civil aviation",
+      "caa",
+      "airport authority"
+    ],
+    "ndma_pdma": [
+      "Disaster Management Authority",
+      "قدرتی آفات کا ادارہ",
+      "ndma",
+      "pdma",
+      "disaster management",
+      "آفات"
+    ],
+    "postal": [
+      "Post Office",
+      "ڈاک خانہ",
+      "post office",
+      "pakistan post",
+      "dak khana",
+      "postal service"
+    ],
+    "hec": [
+      "Higher Education Commission",
+      "ہائر ایجوکیشن کمیشن",
+      "hec",
+      "higher education commission",
+      "scholarship office"
+    ],
+    "board_education": [
+      "Education Board",
+      "تعلیمی بورڈ",
+      "education board",
+      "bise",
+      "matric board",
+      "inter board",
+      "امتحانی بورڈ"
+    ],
+    "public_university": [
+      "Public University",
+      "سرکاری یونیورسٹی",
+      "public university",
+      "government university",
+      "جامعہ"
+    ],
+    "licensing": [
+      "Licensing Office",
+      "لائسنس دفتر",
+      "license office",
+      "licence office",
+      "permit office",
+      "لائسنس"
+    ],
+    "water_sanitation": [
+      "Water and Sanitation Authority",
+      "واٹر اینڈ سینیٹیشن",
+      "wasa",
+      "water supply",
+      "sewerage",
+      "sanitation"
+    ],
+    "sui_gas": [
+      "Sui Gas Office",
+      "سوئی گیس دفتر",
+      "sui gas",
+      "sngpl",
+      "ssgc",
+      "gas connection"
+    ],
+    "electric_supply": [
+      "Electricity Distribution Company",
+      "بجلی کمپنی",
+      "pesco",
+      "iesco",
+      "lesco",
+      "hesco",
+      "sepco",
+      "fesco",
+      "qesco",
+      "electricity office"
+    ],
+    "labour_inspection": [
+      "Labour Inspectorate",
+      "محکمہ محنت / لیبر انسپکٹر",
+      "labour inspector",
+      "labour department",
+      "mazdoor office",
+      "minimum wage"
+    ],
+    "eobi": [
+      "EOBI",
+      "ای او بی آئی",
+      "eobi",
+      "old age pension",
+      "old age benefits"
+    ],
+    "social_security": [
+      "Employees Social Security",
+      "سوشل سکیورٹی",
+      "social security",
+      "pessi",
+      "sessi",
+      "sehat card"
+    ],
+    "zakat": [
+      "Zakat Department",
+      "محکمہ زکوٰۃ",
+      "zakat department",
+      "zakat committee",
+      "زکوۃ"
+    ],
+    "baitulmal": [
+      "Pakistan Bait-ul-Mal",
+      "پاکستان بیت المال",
+      "bait ul mal",
+      "bait-ul-mal",
+      "pbm",
+      "بیت المال"
+    ],
+    "livestock": [
+      "Livestock Department",
+      "محکمہ لائیو اسٹاک",
+      "livestock",
+      "veterinary hospital",
+      "مویشی"
+    ],
+    "fisheries": [
+      "Fisheries Department",
+      "محکمہ ماہی پروری",
+      "fisheries",
+      "fish farm",
+      "ماہی پروری"
+    ],
+    "food_department": [
+      "Food Department",
+      "محکمہ خوراک",
+      "food department",
+      "food procurement",
+      "wheat procurement",
+      "گندم خریداری"
+    ],
+    "public_works": [
+      "Public Works Department",
+      "محکمہ تعمیرات عامہ",
+      "public works",
+      "c&w department",
+      "communication and works",
+      "تعمیرات"
+    ],
+    "housing": [
+      "Housing Authority",
+      "ہاؤسنگ اتھارٹی",
+      "housing authority",
+      "housing department",
+      "development housing"
+    ],
+    "local_government": [
+      "Local Government",
+      "محکمہ بلدیات",
+      "local government",
+      "tma",
+      "tehsil municipal administration",
+      "بلدیاتی ادارہ"
+    ],
+    "police_complaints": [
+      "Police Complaints Authority",
+      "پولیس شکایات اتھارٹی",
+      "police complaint",
+      "complaint against police",
+      "police misconduct"
+    ]
+  },
+  "situations": {
+    "arrest": [
+      "Arrest",
+      "گرفتاری",
+      "giraftari",
+      "giraftar",
+      "گرفتار",
+      "pakar"
+    ],
+    "detention": [
+      "Detention",
+      "حراست",
+      "hirasat",
+      "custody",
+      "hawalat",
+      "حوالات"
+    ],
+    "questioning": [
+      "Questioning",
+      "تفتیش",
+      "tafteesh",
+      "interrogation"
+    ],
+    "office": [
+      "At a government office",
+      "سرکاری دفتر میں"
+    ],
+    "hearing": [
+      "Court case or hearing",
+      "عدالتی مقدمہ"
+    ],
+    "home": [
+      "At home",
+      "گھر پر"
+    ],
+    "admission": [
+      "School admission",
+      "اسکول داخلہ"
+    ],
+    "report": [
+      "Reporting or complaining",
+      "رپورٹ یا شکایت"
+    ],
+    "emergency": [
+      "Medical emergency",
+      "طبی ہنگامی صورت"
+    ]
+  },
+  "categories": {
+    "liberty": [
+      "Liberty",
+      "آزادی",
+      "azadi",
+      "freedom"
+    ],
+    "dignity": [
+      "Dignity",
+      "عزت",
+      "izzat",
+      "وقار"
+    ],
+    "equality": [
+      "Protection of law",
+      "قانون کا تحفظ"
+    ],
+    "justice": [
+      "Justice",
+      "انصاف"
+    ],
+    "information": [
+      "Information",
+      "معلومات"
+    ],
+    "education": [
+      "Education",
+      "تعلیم"
+    ],
+    "health": [
+      "Health",
+      "صحت"
+    ]
+  },
+  "synonyms": [
+    [
+      "lawyer",
+      "وکیل",
+      "wakeel",
+      "vakil",
+      "advocate"
+    ],
+    [
+      "torture",
+      "تشدد",
+      "tashadud",
+      "beating",
+      "اذیت",
+      "marpit"
+    ],
+    [
+      "magistrate",
+      "مجسٹریٹ",
+      "majistret"
+    ],
+    [
+      "hours",
+      "گھنٹے",
+      "ghante",
+      "ghanta"
+    ]
+  ]
+}

@@ -1,0 +1,1759 @@
+[
+  {
+    "id": "const-10-1",
+    "title": {
+      "en": "If arrested: ask why, and ask for a lawyer",
+      "ur": "گرفتاری پر: وجہ پوچھیں اور وکیل مانگیں"
+    },
+    "summary": {
+      "en": "An arrested person cannot be kept in custody without being told the grounds as soon as may be, and cannot be denied a lawyer of their choice.",
+      "ur": "گرفتار شخص کو جلد از جلد وجہ بتائے بغیر حراست میں نہیں رکھا جا سکتا، اور اسے اپنی پسند کے وکیل سے محروم نہیں کیا جا سکتا۔"
+    },
+    "sayToOfficer": {
+      "en": "Please tell me the grounds of my arrest. I wish to consult a lawyer of my choice.",
+      "ur": "براہِ کرم مجھے میری گرفتاری کی وجہ بتائیں۔ میں اپنی پسند کے وکیل سے مشورہ کرنا چاہتا/چاہتی ہوں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Does not apply to detention under a preventive detention law (Art. 10(3); other safeguards apply) or to an enemy alien (Art. 10(9)).",
+        "ur": "احتیاطی نظربندی کے قانون کے تحت حراست (آرٹیکل 10(3)، جہاں دیگر تحفظات لاگو ہیں) یا دشمن ملک کے غیر ملکی (آرٹیکل 10(9)) پر لاگو نہیں۔"
+      }
+    ],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 10(1)"
+    },
+    "officialText": "No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest, nor shall he be denied the right to consult and be defended by a legal practitioner of his choice.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "police",
+      "prison"
+    ],
+    "situations": [
+      "arrest"
+    ],
+    "category": "liberty",
+    "keywords": [
+      "arrest",
+      "lawyer",
+      "police",
+      "giraftari",
+      "wakeel",
+      "vakil",
+      "گرفتاری",
+      "وکیل",
+      "پولیس"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-10-2",
+    "title": {
+      "en": "Magistrate within 24 hours",
+      "ur": "24 گھنٹے کے اندر مجسٹریٹ کے سامنے پیشی"
+    },
+    "summary": {
+      "en": "An arrested and detained person must be produced before a magistrate within 24 hours, not counting travel time to the nearest magistrate's court. Longer custody needs a magistrate's authority.",
+      "ur": "گرفتار اور زیرِ حراست شخص کو 24 گھنٹے کے اندر مجسٹریٹ کے سامنے پیش کرنا لازم ہے (قریبی مجسٹریٹ کی عدالت تک سفر کا وقت شامل نہیں)۔ مزید حراست کے لیے مجسٹریٹ کی اجازت ضروری ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "I must be produced before a magistrate within 24 hours.",
+      "ur": "مجھے 24 گھنٹے کے اندر مجسٹریٹ کے سامنے پیش کرنا لازم ہے۔"
+    },
+    "exceptions": [
+      {
+        "en": "Does not apply to preventive detention (Art. 10(3)) or an enemy alien (Art. 10(9)).",
+        "ur": "احتیاطی نظربندی (آرٹیکل 10(3)) یا دشمن ملک کے غیر ملکی (آرٹیکل 10(9)) پر لاگو نہیں۔"
+      }
+    ],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 10(2)"
+    },
+    "officialText": "Every person who is arrested and detained in custody shall be produced before a magistrate within a period of twenty-four hours of such arrest, excluding the time necessary for the journey from the place of arrest to the court of the nearest magistrate, and no such person shall be detained in custody beyond the said period without the authority of a magistrate.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "police",
+      "courts",
+      "prison"
+    ],
+    "situations": [
+      "arrest",
+      "detention"
+    ],
+    "category": "liberty",
+    "keywords": [
+      "magistrate",
+      "remand",
+      "custody",
+      "24 hours",
+      "hawalat",
+      "majistret",
+      "حوالات",
+      "حراست",
+      "مجسٹریٹ"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-14-2",
+    "title": {
+      "en": "No torture to extract evidence",
+      "ur": "ثبوت حاصل کرنے کے لیے تشدد ممنوع"
+    },
+    "summary": {
+      "en": "No person may be tortured for the purpose of extracting evidence.",
+      "ur": "کسی شخص کو شہادت حاصل کرنے کے لیے اذیت نہیں دی جا سکتی۔"
+    },
+    "sayToOfficer": {
+      "en": "The Constitution forbids torture to extract evidence.",
+      "ur": "آئین ثبوت حاصل کرنے کے لیے تشدد کی ممانعت کرتا ہے۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 14(2)"
+    },
+    "officialText": "No person shall be subjected to torture for the purpose of extracting evidence.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "police",
+      "prison"
+    ],
+    "situations": [
+      "arrest",
+      "questioning"
+    ],
+    "category": "dignity",
+    "keywords": [
+      "torture",
+      "beating",
+      "tashadud",
+      "maar peet",
+      "تشدد",
+      "مار پیٹ"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-4-1",
+    "title": {
+      "en": "Be treated according to law",
+      "ur": "قانون کے مطابق سلوک"
+    },
+    "summary": {
+      "en": "Every citizen, and every other person in Pakistan, has the right to the protection of law and to be treated according to law.",
+      "ur": "ہر شہری اور پاکستان میں موجود ہر شخص کو قانون کے تحفظ اور قانون کے مطابق سلوک کا حق ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please deal with my matter according to law.",
+      "ur": "براہِ کرم میرا معاملہ قانون کے مطابق دیکھیں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 4(1)"
+    },
+    "officialText": "To enjoy the protection of law and to be treated in accordance with law is the inalienable right of every citizen, wherever he may be, and of every other person for the time being within Pakistan.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "government",
+      "police"
+    ],
+    "situations": [
+      "office"
+    ],
+    "category": "equality",
+    "keywords": [
+      "government office",
+      "daftar",
+      "سرکاری دفتر",
+      "officer"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-10a",
+    "title": {
+      "en": "Fair trial and due process",
+      "ur": "منصفانہ سماعت"
+    },
+    "summary": {
+      "en": "In a criminal charge, or when your civil rights and duties are being decided, you are entitled to a fair trial and due process.",
+      "ur": "فوجداری الزام میں، یا آپ کے دیوانی حقوق و ذمہ داریوں کے فیصلے میں، آپ منصفانہ سماعت اور قانونی طریقۂ کار کے حقدار ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "I request a fair hearing and due process.",
+      "ur": "میں منصفانہ سماعت اور قانونی طریقۂ کار کی درخواست کرتا/کرتی ہوں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 10A"
+    },
+    "officialText": "For the determination of his civil rights and obligations or in any criminal charge against him a person shall be entitled to a fair trial and due process.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "courts"
+    ],
+    "situations": [
+      "hearing"
+    ],
+    "category": "justice",
+    "keywords": [
+      "fair trial",
+      "case",
+      "muqadma",
+      "مقدمہ",
+      "insaf",
+      "انصاف"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-13b",
+    "title": {
+      "en": "You cannot be forced to testify against yourself",
+      "ur": "اپنے خلاف گواہی پر مجبور نہیں کیا جا سکتا"
+    },
+    "summary": {
+      "en": "A person accused of an offence cannot be compelled to be a witness against himself or herself.",
+      "ur": "جرم کے ملزم کو اپنے ہی خلاف گواہ بننے پر مجبور نہیں کیا جا سکتا۔"
+    },
+    "sayToOfficer": {
+      "en": "I cannot be compelled to be a witness against myself.",
+      "ur": "مجھے اپنے خلاف گواہ بننے پر مجبور نہیں کیا جا سکتا۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 13(b)"
+    },
+    "officialText": "No person shall, when accused of an offence, be compelled to be a witness against himself.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "police",
+      "courts"
+    ],
+    "situations": [
+      "questioning"
+    ],
+    "category": "liberty",
+    "keywords": [
+      "confession",
+      "statement",
+      "bayan",
+      "iqrar",
+      "بیان",
+      "اقرار"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-14-1",
+    "title": {
+      "en": "Dignity and privacy of home",
+      "ur": "عزتِ نفس اور گھر کی خلوت"
+    },
+    "summary": {
+      "en": "Human dignity cannot be violated. The privacy of the home is also protected, subject to law.",
+      "ur": "انسان کی عزت قابلِ حرمت ہے۔ قانون کے تابع، گھر کی خلوت بھی محفوظ ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please respect my dignity and the privacy of my home.",
+      "ur": "براہِ کرم میری عزت اور گھر کی خلوت کا احترام کریں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Privacy of the home is subject to law.",
+        "ur": "گھر کی خلوت کا حق قانون کے تابع ہے۔"
+      }
+    ],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 14(1)"
+    },
+    "officialText": "The dignity of man and, subject to law, the privacy of home, shall be inviolable.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "police",
+      "government"
+    ],
+    "situations": [
+      "home"
+    ],
+    "category": "dignity",
+    "keywords": [
+      "privacy",
+      "house",
+      "raid",
+      "ghar",
+      "chhapa",
+      "گھر",
+      "چھاپہ"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-19a",
+    "title": {
+      "en": "Right to information",
+      "ur": "معلومات تک رسائی کا حق"
+    },
+    "summary": {
+      "en": "Citizens have the right to access information in all matters of public importance.",
+      "ur": "شہریوں کو عوامی اہمیت کے تمام معاملات میں معلومات تک رسائی کا حق ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "I wish to request this information. Please tell me the lawful procedure.",
+      "ur": "میں یہ معلومات حاصل کرنا چاہتا/چاہتی ہوں۔ براہِ کرم قانونی طریقہ بتائیں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Subject to regulation and reasonable restrictions imposed by law.",
+        "ur": "قانون کی عائد کردہ ضابطہ بندی اور معقول پابندیوں کے تابع۔"
+      }
+    ],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 19A"
+    },
+    "officialText": "Every citizen shall have the right to have access to information in all matters of public importance subject to regulation and reasonable restrictions imposed by law.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "government"
+    ],
+    "situations": [
+      "office"
+    ],
+    "category": "information",
+    "keywords": [
+      "RTI",
+      "information",
+      "record",
+      "maloomat",
+      "معلومات",
+      "ریکارڈ"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "const-25a",
+    "title": {
+      "en": "Free education, ages 5 to 16",
+      "ur": "5 سے 16 سال تک مفت تعلیم"
+    },
+    "summary": {
+      "en": "The State must provide free and compulsory education to all children aged five to sixteen, in the manner set by law.",
+      "ur": "ریاست پانچ سے سولہ سال کے تمام بچوں کو قانون کے مقررہ طریقے سے مفت اور لازمی تعلیم فراہم کرے گی۔"
+    },
+    "sayToOfficer": {
+      "en": "My child has a constitutional right to free education. Please guide me on admission.",
+      "ur": "میرے بچے کو مفت تعلیم کا آئینی حق ہے۔ براہِ کرم داخلے میں رہنمائی کریں۔"
+    },
+    "exceptions": [
+      {
+        "en": "The manner of delivery is determined by law.",
+        "ur": "فراہمی کا طریقہ قانون طے کرتا ہے۔"
+      }
+    ],
+    "reference": {
+      "law": "Constitution of Pakistan, 1973",
+      "provision": "Article 25A"
+    },
+    "officialText": "The State shall provide free and compulsory education to all children of the age of five to sixteen years in such manner as may be determined by law.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "institutions": [
+      "education"
+    ],
+    "situations": [
+      "admission"
+    ],
+    "category": "education",
+    "keywords": [
+      "school",
+      "fees",
+      "child",
+      "bacha",
+      "taleem",
+      "اسکول",
+      "فیس",
+      "بچہ",
+      "تعلیم"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "Ministry of Law and Justice (hosted by the National Assembly)",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "editionDate": "2025-11-21",
+      "accessed": "2026-12-23"
+    },
+    "verification": {
+      "status": "source-verified",
+      "note": "Official English wording compared. Plain explanation and Urdu not reviewed by a lawyer."
+    },
+    "amendment": {
+      "title": "Constitution (Twenty-seventh Amendment) Act, 2025 (Act XXXII of 2025), Gazette of Pakistan, Extraordinary",
+      "url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "gazetteDate": "2025-11-13"
+    },
+    "lastVerified": "2026-12-23",
+    "guidance": {
+      "en": "Stay calm. Note the date, time, place and names. Keep copies of papers.",
+      "ur": "پُرسکون رہیں۔ تاریخ، وقت، جگہ اور نام لکھ لیں۔ کاغذات کی نقل رکھیں۔"
+    },
+    "kind": "constitutional"
+  },
+  {
+    "id": "crpc-154",
+    "kind": "statute",
+    "title": {
+      "en": "Police must write down a serious-offence report (FIR)",
+      "ur": "سنگین جرم کی اطلاع (ایف آئی آر) درج کرنا لازم"
+    },
+    "summary": {
+      "en": "If you report a cognizable offence (one where police may arrest without a warrant), the officer in charge must have it written down, read it to you, get your signature and enter it in the station book.",
+      "ur": "اگر آپ قابلِ دست اندازی جرم (جس میں پولیس بغیر وارنٹ گرفتار کر سکتی ہے) کی اطلاع دیں تو تھانے کا انچارج اسے تحریر کرائے، آپ کو پڑھ کر سنائے، دستخط لے اور رجسٹر میں درج کرے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please record my information under section 154 CrPC.",
+      "ur": "براہِ کرم ضابطہ فوجداری کی دفعہ 154 کے تحت میری اطلاع درج کریں۔"
+    },
+    "guidance": {
+      "en": "Give the facts, date, time and place in writing. Read before signing. Ask for a copy.",
+      "ur": "واقعہ، تاریخ، وقت اور جگہ لکھ کر دیں۔ دستخط سے پہلے پڑھیں۔ نقل مانگیں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Non-cognizable offences follow a different procedure (section 155). Later provisos are not summarised here.",
+        "ur": "ناقابلِ دست اندازی جرائم کا طریقہ الگ ہے (دفعہ 155)۔ بعد کی شرائط یہاں شامل نہیں۔"
+      }
+    ],
+    "reference": {
+      "law": "Code of Criminal Procedure, 1898",
+      "provision": "Section 154"
+    },
+    "officialText": "Every information relating to the commission of a cognizable offence if given orally to an officer in charge of a police station, shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing as aforesaid, shall be signed by the person giving it, and the substance thereof shall be entered in a book to be kept by such officer in such form as the Provincial Government may prescribe in this behalf.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "source": {
+      "title": "The Code of Criminal Procedure, 1898",
+      "publisher": "Ministry of Law and Justice / Pakistan Code",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator42956bfa0c49fd1146daa6d1a5c9cd30.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "Section 154 wording checked against the official Code of Criminal Procedure PDF on Pakistan Code. The Code page notes that the text is under review; confirm amendments and provincial adaptations before release."
+    },
+    "institutions": [
+      "police"
+    ],
+    "situations": [
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "FIR",
+      "ایف آئی آر",
+      "report",
+      "complaint",
+      "chori",
+      "theft",
+      "مقدمہ درج",
+      "چوری",
+      "parcha",
+      "پرچہ"
+    ]
+  },
+  {
+    "id": "crpc-22a",
+    "kind": "statute",
+    "title": {
+      "en": "If police will not register your case",
+      "ur": "اگر پولیس مقدمہ درج نہ کرے"
+    },
+    "summary": {
+      "en": "You can apply to the Justice of Peace (a Sessions or Additional Sessions Judge). The judge may give directions to the police about non-registration of a case.",
+      "ur": "آپ جسٹس آف پیس (سیشن یا ایڈیشنل سیشن جج) کو درخواست دے سکتے ہیں۔ جج مقدمہ درج نہ ہونے پر پولیس کو ہدایت دے سکتے ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "I will apply to the Justice of Peace about non-registration of my case.",
+      "ur": "میں مقدمہ درج نہ ہونے پر جسٹس آف پیس کو درخواست دوں گا/گی۔"
+    },
+    "guidance": {
+      "en": "Keep a copy of your written report and note who refused and when. You may first write to a senior police officer.",
+      "ur": "تحریری درخواست کی نقل رکھیں، نوٹ کریں کس نے کب انکار کیا۔ پہلے اعلیٰ پولیس افسر کو بھی لکھ سکتے ہیں۔"
+    },
+    "exceptions": [
+      {
+        "en": "The judge has discretion; a direction is not automatic.",
+        "ur": "ہدایت دینا جج کی صوابدید ہے، خودکار نہیں۔"
+      }
+    ],
+    "reference": {
+      "law": "Code of Criminal Procedure, 1898",
+      "provision": "Section 22-A(6)(i)"
+    },
+    "officialText": "An ex-officio Justice of the Peace may issue appropriate directions to the police authorities concerned on a complaint regarding (i) non-registration of criminal case",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "source": {
+      "title": "Sindh High Court judgment quoting section 22-A(6)",
+      "publisher": "High Court of Sindh",
+      "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjUzNDc4Y2Ztcy1kYzgz",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "needs-legal-review",
+      "note": "Compared with the cited official source. Not reviewed by a lawyer."
+    },
+    "institutions": [
+      "police",
+      "courts"
+    ],
+    "situations": [
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "FIR",
+      "ایف آئی آر",
+      "refuse",
+      "refusal",
+      "انکار",
+      "22A",
+      "complaint",
+      "شکایت"
+    ]
+  },
+  {
+    "id": "medical-ict",
+    "kind": "statute",
+    "title": {
+      "en": "Injured person: treatment comes first",
+      "ur": "زخمی کا علاج سب سے پہلے"
+    },
+    "summary": {
+      "en": "A hospital must give an injured person medical aid without delay, before police or medico-legal paperwork.",
+      "ur": "ہسپتال زخمی شخص کو پولیس یا میڈیکو لیگل کارروائی سے پہلے بلا تاخیر طبی امداد دے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please treat this injured person now. Paperwork can follow.",
+      "ur": "براہِ کرم زخمی کا فوراً علاج کریں، کاغذی کارروائی بعد میں ہو سکتی ہے۔"
+    },
+    "guidance": {
+      "en": "Ask for the emergency doctor. Note names and time.",
+      "ur": "ایمرجنسی ڈاکٹر کو بلائیں۔ نام اور وقت لکھ لیں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Shown for Islamabad only here. Provinces may have their own law.",
+        "ur": "یہاں صرف اسلام آباد کے لیے دکھایا گیا ہے۔ صوبوں کے اپنے قوانین ہو سکتے ہیں۔"
+      }
+    ],
+    "reference": {
+      "law": "Injured Persons (Medical Aid) Act, 2004",
+      "provision": "Section 3"
+    },
+    "officialText": "Where an injured person is brought to a hospital, he shall be provided medical aid without delay on priority basis over all other medico-legal formalities.",
+    "jurisdictions": [
+      "ICT"
+    ],
+    "source": {
+      "title": "Injured Persons (Medical Aid) Act, 2004 (Act XII of 2004)",
+      "publisher": "Pakistan Code",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator5685f6fb8e684afa7ddb8d906f3dea94.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "Compared with the cited official source. Not reviewed by a lawyer."
+    },
+    "institutions": [
+      "hospital",
+      "police"
+    ],
+    "situations": [
+      "emergency"
+    ],
+    "category": "health",
+    "keywords": [
+      "emergency",
+      "accident",
+      "injured",
+      "زخمی",
+      "حادثہ",
+      "ایمرجنسی",
+      "ilaj",
+      "علاج",
+      "zakhmi"
+    ]
+  },
+  {
+    "id": "medical-sd",
+    "kind": "statute",
+    "title": {
+      "en": "Sindh: emergency treatment without delay",
+      "ur": "سندھ: بلا تاخیر ہنگامی علاج"
+    },
+    "summary": {
+      "en": "In Sindh, an injured person brought to a hospital must get compulsory treatment at once, without first completing medico-legal formalities. The Act also bars demanding payment for this treatment.",
+      "ur": "سندھ میں ہسپتال لائے گئے زخمی کو میڈیکو لیگل کارروائی مکمل کیے بغیر فوراً لازمی علاج ملنا چاہیے۔ قانون اس علاج کے لیے رقم مانگنے سے بھی روکتا ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please give emergency treatment under the Amal Umer Act.",
+      "ur": "براہِ کرم امل عمر ایکٹ کے تحت ہنگامی علاج دیں۔"
+    },
+    "guidance": {
+      "en": "Ask for the emergency doctor. Note names and time.",
+      "ur": "ایمرجنسی ڈاکٹر کو بلائیں۔ نام اور وقت لکھ لیں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Sindh Injured Persons Compulsory Medical Treatment (Amal Umer) Act, 2019",
+      "provision": "Section 3"
+    },
+    "officialText": "Where an injured person is brought to a hospital, such injured person shall be provided with compulsory medical treatment without any delay, on a priority basis, without complying with medico-legal formalities or demanding …",
+    "jurisdictions": [
+      "SD"
+    ],
+    "source": {
+      "title": "Sindh Assembly notification of the 2019 Act (extract)",
+      "publisher": "Sindh Healthcare Commission",
+      "url": "https://shcc.org.pk/wp-content/uploads/2022/12/Amal_Act.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "needs-legal-review",
+      "note": "Only an extract was checked; full section and payment rule need checking."
+    },
+    "institutions": [
+      "hospital"
+    ],
+    "situations": [
+      "emergency"
+    ],
+    "category": "health",
+    "keywords": [
+      "emergency",
+      "accident",
+      "injured",
+      "amal umar",
+      "زخمی",
+      "حادثہ",
+      "علاج",
+      "ilaj",
+      "fees"
+    ]
+  },
+  {
+    "id": "rti-14",
+    "kind": "statute",
+    "title": {
+      "en": "Federal offices: answer in 10 working days",
+      "ur": "وفاقی ادارے: 10 کاروباری دن میں جواب"
+    },
+    "summary": {
+      "en": "A federal public body must answer your written information request within 10 working days. It can extend by up to 10 more in some cases. Information needed to protect life or liberty: 3 working days.",
+      "ur": "وفاقی سرکاری ادارہ آپ کی تحریری درخواستِ معلومات کا 10 کاروباری دن میں جواب دے۔ بعض صورتوں میں مزید 10 دن تک توسیع ہو سکتی ہے۔ جان یا آزادی سے متعلق معلومات 3 کاروباری دن میں۔"
+    },
+    "sayToOfficer": {
+      "en": "This is a request under the Right of Access to Information Act, 2017.",
+      "ur": "یہ رائٹ آف ایکسیس ٹو انفارمیشن ایکٹ 2017 کے تحت درخواست ہے۔"
+    },
+    "guidance": {
+      "en": "Apply in writing to the designated official and keep proof of the date. No answer: appeal to the Pakistan Information Commission (appeal is free).",
+      "ur": "نامزد افسر کو تحریری درخواست دیں اور تاریخ کا ثبوت رکھیں۔ جواب نہ ملے تو پاکستان انفارمیشن کمیشن میں اپیل کریں (اپیل مفت ہے)۔"
+    },
+    "exceptions": [
+      {
+        "en": "Federal public bodies only. Some information is exempt. A copying fee may be charged.",
+        "ur": "صرف وفاقی ادارے۔ بعض معلومات مستثنیٰ ہیں۔ نقل کی فیس لی جا سکتی ہے۔"
+      }
+    ],
+    "reference": {
+      "law": "Right of Access to Information Act, 2017",
+      "provision": "Section 14"
+    },
+    "officialText": "a public body shall be required to respond to a request as soon as possible and in any case within ten working days of receipt of the request",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "The Right of Access to Information Act, 2017",
+      "publisher": "Ministry of Law and Justice / Pakistan Code",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator3599d65bc5ecb2dd1915d04c7db91e8f.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "Section 14 checked against the federal Act published on Pakistan Code. The plain-language explanation is not lawyer-reviewed; provincial information laws are separate."
+    },
+    "institutions": [
+      "government",
+      "nadra",
+      "fbr",
+      "passport",
+      "immigration",
+      "post",
+      "fia",
+      "election",
+      "hec",
+      "information_commission"
+    ],
+    "situations": [
+      "office"
+    ],
+    "category": "information",
+    "keywords": [
+      "RTI",
+      "information",
+      "maloomat",
+      "معلومات",
+      "record"
+    ],
+    "complaint": {
+      "name": {
+        "en": "Pakistan Information Commission",
+        "ur": "پاکستان انفارمیشن کمیشن"
+      },
+      "url": "https://rti.gov.pk"
+    }
+  },
+  {
+    "id": "wm",
+    "kind": "procedure",
+    "title": {
+      "en": "Free complaint against a federal office",
+      "ur": "وفاقی ادارے کے خلاف مفت شکایت"
+    },
+    "summary": {
+      "en": "For delay, neglect or unfair treatment by a federal agency you can complain to the Wafaqi Mohtasib. No fee or lawyer is needed. File within 3 months. Helpline 1055.",
+      "ur": "وفاقی ادارے کی تاخیر، غفلت یا ناانصافی پر وفاقی محتسب کو شکایت کریں۔ نہ فیس نہ وکیل۔ 3 ماہ کے اندر دائر کریں۔ ہیلپ لائن 1055۔"
+    },
+    "sayToOfficer": {
+      "en": "If this is not resolved, I will complain to the Wafaqi Mohtasib.",
+      "ur": "یہ مسئلہ حل نہ ہوا تو میں وفاقی محتسب کو شکایت کروں گا/گی۔"
+    },
+    "guidance": {
+      "en": "Complain to the office first and keep the receipt. Then file online, by post, email or in person.",
+      "ur": "پہلے متعلقہ دفتر کو شکایت دیں اور رسید رکھیں۔ پھر آن لائن، ڈاک، ای میل یا خود جا کر دائر کریں۔"
+    },
+    "exceptions": [
+      {
+        "en": "Federal agencies only; some matters are excluded. Tax complaints go elsewhere.",
+        "ur": "صرف وفاقی ادارے؛ بعض معاملات شامل نہیں۔ ٹیکس کی شکایت کا فورم الگ ہے۔"
+      }
+    ],
+    "reference": {
+      "law": "Wafaqi Mohtasib (Federal Ombudsman) complaint procedure",
+      "provision": "FAQ, time limit"
+    },
+    "officialText": "A complaint must be filed with the Wafaqi Mohtasib within 03 months of the cause of one’s grievance.",
+    "jurisdictions": [
+      "PK"
+    ],
+    "source": {
+      "title": "Frequently Asked Questions about complaints",
+      "publisher": "Wafaqi Mohtasib Secretariat",
+      "url": "https://mohtasib.gov.pk/Detail/YmZhYzY4ODktNjNkMC00ZWNlLWI4YjAtYjViYzJmZjlkYjc2",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "Compared with the cited official source. Not reviewed by a lawyer."
+    },
+    "institutions": [
+      "nadra",
+      "passport",
+      "immigration",
+      "electricity",
+      "gas",
+      "post"
+    ],
+    "situations": [
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "complaint",
+      "shikayat",
+      "شکایت",
+      "ombudsman",
+      "mohtasib",
+      "محتسب",
+      "delay",
+      "bill",
+      "CNIC"
+    ],
+    "complaint": {
+      "name": {
+        "en": "Wafaqi Mohtasib (1055)",
+        "ur": "وفاقی محتسب (1055)"
+      },
+      "url": "https://mohtasib.gov.pk"
+    }
+  },
+  {
+    "id": "mohtasib-sd",
+    "kind": "procedure",
+    "title": {
+      "en": "Sindh: free ombudsman complaint",
+      "ur": "سندھ: محتسب کو مفت شکایت"
+    },
+    "summary": {
+      "en": "The Sindh Mohtasib takes complaints within its jurisdiction, free of charge.",
+      "ur": "سندھ محتسب اپنے دائرۂ اختیار کی شکایات مفت سنتا ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "I may take this complaint to the Mohtasib Sindh.",
+      "ur": "میں یہ شکایت محتسب سندھ کے پاس لے جا سکتا/سکتی ہوں۔"
+    },
+    "guidance": {
+      "en": "Complain to the department first and keep copies.",
+      "ur": "پہلے محکمے کو شکایت دیں اور نقل رکھیں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Provincial Ombudsman (Mohtasib) Sindh complaint service",
+      "provision": "Complaint FAQs"
+    },
+    "officialText": "The Provincial Ombudsman (Mohtasib) Sindhs services are free.",
+    "jurisdictions": [
+      "SD"
+    ],
+    "source": {
+      "title": "Complaint FAQs",
+      "publisher": "Mohtasib Sindh",
+      "url": "https://mohtasibsindh.gov.pk/MakeAComplaint/ComplaintFAQs",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "Compared with the cited official source. Not reviewed by a lawyer."
+    },
+    "institutions": [
+      "government",
+      "municipal",
+      "land",
+      "dc",
+      "excise",
+      "labour",
+      "welfare",
+      "agriculture",
+      "transport",
+      "water"
+    ],
+    "situations": [
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "complaint",
+      "shikayat",
+      "شکایت",
+      "mohtasib",
+      "محتسب",
+      "ombudsman"
+    ],
+    "complaint": {
+      "name": {
+        "en": "Mohtasib Sindh",
+        "ur": "محتسب سندھ"
+      },
+      "url": "https://mohtasibsindh.gov.pk"
+    }
+  },
+  {
+    "id": "const-25-equality",
+    "title": {
+      "en": "Equal protection of the law",
+      "ur": "قانون کے سامنے برابری"
+    },
+    "summary": {
+      "en": "All citizens are equal before the law and are entitled to equal protection. A public office must apply the law without unlawful discrimination.",
+      "ur": "تمام شہری قانون کے سامنے برابر ہیں اور قانون کا یکساں تحفظ پانے کے حق دار ہیں۔ سرکاری دفتر کو قانون کا اطلاق غیر قانونی امتیاز کے بغیر کرنا چاہیے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Constitution of the Islamic Republic of Pakistan, 1973",
+      "provision": "Article 25(1)"
+    },
+    "officialText": "All citizens are equal before law and are entitled to equal protection of law.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT"
+    ],
+    "source": {
+      "title": "The Constitution of the Islamic Republic of Pakistan, as amended up to the Twenty-Seventh Amendment",
+      "publisher": "National Assembly / Ministry of Law and Justice",
+      "url": "https://na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "constitutional",
+    "guidance": {
+      "en": "The protection is subject to the Constitution and applicable law. Check the specific service rules for the department.",
+      "ur": "یہ تحفظ آئین اور متعلقہ قانون کے تابع ہے۔ ہر محکمے کے مخصوص سروس قواعد بھی دیکھیں۔"
+    },
+    "institutions": [
+      "government",
+      "police",
+      "hospital",
+      "education",
+      "nadra",
+      "fbr",
+      "land",
+      "dc",
+      "municipal",
+      "labour",
+      "welfare",
+      "passport",
+      "excise",
+      "transport"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "equality",
+    "keywords": [
+      "equal treatment",
+      "discrimination",
+      "barabari",
+      "imtiyaz",
+      "برابری",
+      "امتیاز",
+      "public office",
+      "government office"
+    ]
+  },
+  {
+    "id": "rti-federal-no-reason",
+    "title": {
+      "en": "You do not have to explain why you want a public record",
+      "ur": "سرکاری ریکارڈ مانگنے کی وجہ بتانا ضروری نہیں"
+    },
+    "summary": {
+      "en": "A Pakistani citizen may request information held by a federal public body. The request must identify the record, but the applicant is not required to give a reason.",
+      "ur": "پاکستانی شہری وفاقی سرکاری ادارے کے پاس موجود معلومات یا ریکارڈ مانگ سکتا ہے۔ درخواست میں مطلوبہ ریکارڈ واضح کریں، لیکن وجہ بتانا ضروری نہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Right of Access to Information Act, 2017",
+      "provision": "Sections 3 and 11(1)–(5)"
+    },
+    "officialText": "In no case shall an applicant be required to provide reasons for his request.",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "The Right of Access to Information Act, 2017",
+      "publisher": "Ministry of Law and Justice / Pakistan Code",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator3599d65bc5ecb2dd1915d04c7db91e8f.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "statute",
+    "guidance": {
+      "en": "This federal Act applies to public bodies within its definition. Provincial and territorial information laws may have different procedures.",
+      "ur": "یہ وفاقی قانون اپنی تعریف کے مطابق وفاقی عوامی اداروں پر لاگو ہوتا ہے۔ صوبوں اور علاقوں کے معلوماتی قوانین کا طریقہ مختلف ہو سکتا ہے۔"
+    },
+    "institutions": [
+      "government",
+      "nadra",
+      "fbr",
+      "passport",
+      "immigration",
+      "post",
+      "fia",
+      "election",
+      "hec",
+      "information_commission"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "information",
+    "keywords": [
+      "rti",
+      "public information",
+      "record request",
+      "why information",
+      "reason for request",
+      "maloomat",
+      "record",
+      "ریکارڈ",
+      "معلومات",
+      "وجہ"
+    ]
+  },
+  {
+    "id": "rti-federal-deadline",
+    "title": {
+      "en": "Federal public bodies: response usually within 10 working days",
+      "ur": "وفاقی ادارے: عموماً 10 دفتری دن میں جواب"
+    },
+    "summary": {
+      "en": "A federal public body must respond to an information request within 10 working days. It may extend the period by up to 10 more working days in specified cases. Information needed to protect life or liberty must be provided within 3 working days.",
+      "ur": "وفاقی عوامی ادارے کو معلومات کی درخواست کا جواب 10 دفتری دن میں دینا ہوتا ہے۔ مخصوص صورتوں میں مزید 10 دفتری دن کی توسیع ہو سکتی ہے۔ جان یا آزادی کے تحفظ کے لیے درکار معلومات 3 دفتری دن میں دینی ہوتی ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Right of Access to Information Act, 2017",
+      "provision": "Section 14(1)–(3)"
+    },
+    "officialText": "A public body shall be required to respond to a request as soon as possible and in any case within ten working days of receipt of the request.",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "The Right of Access to Information Act, 2017",
+      "publisher": "Ministry of Law and Justice / Pakistan Code",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator3599d65bc5ecb2dd1915d04c7db91e8f.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "statute",
+    "guidance": {
+      "en": "The Act allows a further extension of up to 10 working days for specified reasons. It applies to federal public bodies, not automatically to every provincial office.",
+      "ur": "قانون مخصوص وجوہات پر مزید 10 دفتری دن کی توسیع کی اجازت دیتا ہے۔ یہ وفاقی عوامی اداروں پر لاگو ہے، ہر صوبائی دفتر پر خود بخود نہیں۔"
+    },
+    "institutions": [
+      "government",
+      "nadra",
+      "fbr",
+      "passport",
+      "immigration",
+      "post",
+      "fia",
+      "election",
+      "hec",
+      "information_commission"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "information",
+    "keywords": [
+      "10 working days",
+      "ten days",
+      "rti deadline",
+      "information delay",
+      "teen din",
+      "das din",
+      "دس دفتری دن",
+      "معلومات میں تاخیر"
+    ]
+  },
+  {
+    "id": "nadra-complaints-charter",
+    "title": {
+      "en": "NADRA: how to complain about a service",
+      "ur": "نادرا: سروس کے بارے میں شکایت کیسے کریں"
+    },
+    "summary": {
+      "en": "NADRA lists a 24/7 helpline, an online complaint portal, complaint registers at centres and a customer-service email. Its Services Charter says complaints are tracked and aims to resolve them within 72 hours.",
+      "ur": "نادرا نے 24 گھنٹے ہیلپ لائن، آن لائن شکایت پورٹل، مراکز میں شکایتی رجسٹر اور ای میل دی ہے۔ سروسز چارٹر کے مطابق شکایات ٹریک کی جاتی ہیں اور انہیں 72 گھنٹے میں حل کرنے کا ہدف ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "NADRA Services Charter, Version 3.0 (October 2026)",
+      "provision": "NADRA Services Charter v3.0, complaint channels"
+    },
+    "officialText": "NADRA Helpline (24/7): 1777 from a mobile, or 051-111-786-100 from a landline. Online Complaint Portal: complaints.nadra.gov.pk. Email: csd@nadra.gov.pk. Complaints: logged, tracked and resolved within 72 hours.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT",
+      "GB",
+      "AJK"
+    ],
+    "source": {
+      "title": "NADRA Services Charter, Version 3.0",
+      "publisher": "National Database and Registration Authority",
+      "url": "https://www.nadra.gov.pk/assests/downloadsPdf/nadra-services-charter-en.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "The 72-hour period is the Charter service commitment, not a guarantee that every complex case will be finally decided within that time. Check the latest Charter for updates.",
+      "ur": "72 گھنٹے چارٹر میں درج سروس ٹائم لائن ہے؛ ہر پیچیدہ معاملے کے حتمی فیصلے کی ضمانت نہیں۔ تازہ چارٹر دیکھیں۔"
+    },
+    "institutions": [
+      "nadra"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "information",
+    "keywords": [
+      "nadra complaint",
+      "nadra helpline",
+      "1777",
+      "cnic complaint",
+      "nadra delay",
+      "نادرا شکایت",
+      "نادرا ہیلپ لائن",
+      "شناختی کارڈ شکایت"
+    ]
+  },
+  {
+    "id": "nadra-data-privacy",
+    "title": {
+      "en": "NADRA: report suspected misuse of your identity data",
+      "ur": "نادرا: شناختی ڈیٹا کے غلط استعمال کی شکایت"
+    },
+    "summary": {
+      "en": "If you suspect unauthorized access to your NADRA personal or biometric data, the NADRA Services Charter says you can file a Data Privacy Breach complaint and contact its security team.",
+      "ur": "اگر آپ کو شبہ ہو کہ آپ کے ذاتی یا بائیومیٹرک ڈیٹا تک غیر مجاز رسائی ہوئی ہے تو نادرا سروسز چارٹر کے مطابق ڈیٹا پرائیویسی کی شکایت درج کر سکتے ہیں اور سکیورٹی ٹیم سے رابطہ کر سکتے ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "NADRA Services Charter, Version 3.0 (October 2026)",
+      "provision": "NADRA Services Charter v3.0, section 8.2"
+    },
+    "officialText": "If you believe that an unauthorized person has accessed your personal or biometric data: File a complaint ... with \"Data Privacy Breach\" in the subject line. Report ... to ... cert@nadra.gov.pk.",
+    "jurisdictions": [
+      "PK",
+      "PB",
+      "SD",
+      "KP",
+      "BL",
+      "ICT",
+      "GB",
+      "AJK"
+    ],
+    "source": {
+      "title": "NADRA Services Charter, Version 3.0",
+      "publisher": "National Database and Registration Authority",
+      "url": "https://www.nadra.gov.pk/assests/downloadsPdf/nadra-services-charter-en.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "Use NADRA’s official complaint channel and avoid sharing CNIC images or verification codes with unofficial contacts.",
+      "ur": "نادرا کا سرکاری شکایت چینل استعمال کریں اور غیر سرکاری افراد کو شناختی کارڈ کی تصاویر یا تصدیقی کوڈ نہ دیں۔"
+    },
+    "institutions": [
+      "nadra"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "information",
+    "keywords": [
+      "nadra privacy",
+      "biometric data",
+      "data misuse",
+      "identity data",
+      "cnic data",
+      "ڈیٹا کا غلط استعمال",
+      "بائیومیٹرک",
+      "ذاتی معلومات"
+    ]
+  },
+  {
+    "id": "fbr-taxpayer-hearing",
+    "title": {
+      "en": "FBR: right to be heard in tax matters",
+      "ur": "ایف بی آر: ٹیکس معاملے میں مؤقف پیش کرنے کا حق"
+    },
+    "summary": {
+      "en": "FBR’s Taxpayer Charter says taxpayers can expect a reasonable opportunity to be heard, correct consideration of relevant facts and reasonable time to respond to tax queries.",
+      "ur": "ایف بی آر کے ٹیکس دہندگان کے چارٹر کے مطابق ٹیکس دہندہ کو اپنا مؤقف پیش کرنے کا مناسب موقع، متعلقہ حقائق پر درست غور اور سوالات کا جواب دینے کے لیے مناسب وقت ملنا چاہیے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "FBR Taxpayer Charter",
+      "provision": "FBR Taxpayer Charter, “Allow opportunity of being heard”"
+    },
+    "officialText": "Allowing reasonable opportunity of being heard before concluding your tax affairs; correct appreciation of facts and circumstances relevant to your tax; allowing sufficient / reasonable compliance time to respond to queries concerning your tax affairs.",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "Taxpayer’s Charter",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20218611868449Taxpayercharterupdated.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "This is the FBR Charter’s stated service standard. The applicable tax law and the notice issued in your case determine formal deadlines and procedure.",
+      "ur": "یہ ایف بی آر چارٹر کا بیان کردہ معیار ہے۔ رسمی آخری تاریخ اور طریقہ آپ کے معاملے پر لاگو ٹیکس قانون اور نوٹس سے طے ہوں گے۔"
+    },
+    "institutions": [
+      "fbr"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "taxpayer rights",
+      "right to be heard",
+      "tax notice",
+      "tax query",
+      "fbr hearing",
+      "tax affairs",
+      "taxpayer charter",
+      "ٹیکس دہندہ",
+      "سماعت",
+      "نوٹس"
+    ]
+  },
+  {
+    "id": "fbr-tax-appeal",
+    "title": {
+      "en": "FBR: you can appeal a tax decision",
+      "ur": "ایف بی آر: ٹیکس فیصلے کے خلاف اپیل کا حق"
+    },
+    "summary": {
+      "en": "FBR explains that taxpayers may appeal specified tax decisions, first to the Commissioner (Appeals), and then, where the law permits, to the Appellate Tribunal and higher courts.",
+      "ur": "ایف بی آر کے مطابق مخصوص ٹیکس فیصلوں کے خلاف پہلے کمشنر (اپیلز) کے پاس اور قانون کے مطابق بعد میں اپیلیٹ ٹربیونل اور اعلیٰ عدالتوں میں اپیل کی جا سکتی ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "Income Tax Ordinance, 2001; FBR official appeal guidance",
+      "provision": "Income Tax Ordinance, 2001 and FBR appeal guidance"
+    },
+    "officialText": "The law lays down the procedure, which gives the taxpayer right of appeal before the Commissioner (appeals) and if still not satisfied, a further right of appeal before the Appellate Tribunal and Higher Courts of the country.",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "Income Tax Appeals",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://www.fbr.gov.pk/categ/pay-income-tax/51148/40848/81151",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "Appeal rights, forums and time limits depend on the type of tax order and the applicable tax law. Check the order and current FBR guidance immediately.",
+      "ur": "اپیل کا حق، فورم اور مدت ٹیکس آرڈر اور متعلقہ قانون پر منحصر ہے۔ آرڈر اور ایف بی آر کی تازہ ہدایات فوراً دیکھیں۔"
+    },
+    "institutions": [
+      "fbr"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "justice",
+    "keywords": [
+      "fbr appeal",
+      "tax appeal",
+      "commissioner appeals",
+      "tax decision challenge",
+      "income tax appeal",
+      "اپیل",
+      "ٹیکس اپیل",
+      "ایف بی آر فیصلہ"
+    ]
+  },
+  {
+    "id": "fbr-helpline-complaint",
+    "title": {
+      "en": "FBR: ask a tax question or lodge a service complaint",
+      "ur": "ایف بی آر: ٹیکس سوال یا سروس شکایت درج کریں"
+    },
+    "summary": {
+      "en": "FBR provides a helpline for taxpayer questions and support. Its published guidance says complaints receive a case number and can be followed up.",
+      "ur": "ایف بی آر ٹیکس دہندگان کے سوالات اور مدد کے لیے ہیلپ لائن فراہم کرتا ہے۔ اس کی شائع شدہ معلومات کے مطابق شکایت پر کیس نمبر دیا جاتا ہے جس کے ذریعے پیش رفت معلوم کی جا سکتی ہے۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "FBR official website",
+      "provision": "FBR Helpline service information"
+    },
+    "officialText": "FBR Helpline can be reached through phone (051-111-772-772) and email (helpline@fbr.gov.pk), plus complaints can also be lodged through the website. Taxpayers are provided a case number for each complaint lodged.",
+    "jurisdictions": [
+      "PK",
+      "ICT"
+    ],
+    "source": {
+      "title": "FBR’s Helpline facilitating Taxpayers",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://www.fbr.gov.pk/fbrs-helpline-facilitating-taxpayers-/132149",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "Use the official FBR helpline or website. For a legal challenge to a tax order, follow the separate statutory appeal process.",
+      "ur": "سرکاری ایف بی آر ہیلپ لائن یا ویب سائٹ استعمال کریں۔ ٹیکس آرڈر کو قانونی طور پر چیلنج کرنے کے لیے الگ قانونی اپیل کا طریقہ اختیار کریں۔"
+    },
+    "institutions": [
+      "fbr"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "information",
+    "keywords": [
+      "fbr helpline",
+      "fbr complaint",
+      "tax complaint",
+      "051111772772",
+      "helpline@fbr.gov.pk",
+      "ایف بی آر شکایت",
+      "ٹیکس شکایت"
+    ]
+  },
+  {
+    "id": "hospital-patient-rights-kp",
+    "title": {
+      "en": "KP HCC hospitals (50+ beds): patient rights",
+      "ur": "خیبر پختونخوا کے ہسپتال: مریض کے حقوق اور باعزت علاج"
+    },
+    "summary": {
+      "en": "For hospitals covered by the cited KP Healthcare Commission standard (50 beds and above), the patient charter lists rights to clear information, informed consent, confidentiality, access to medical records, non-discrimination, emergency healthcare and respectful treatment.",
+      "ur": "خیبر پختونخوا ہیلتھ کیئر کمیشن کے مریض چارٹر میں واضح معلومات، باخبر رضامندی، رازداری، طبی ریکارڈ تک رسائی، عدم امتیاز، ہنگامی علاج اور باعزت برتاؤ کے حقوق درج ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "KP Healthcare Commission patient charter",
+      "provision": "KP HCC Minimum Service Delivery Standards, Annexure P, Part A"
+    },
+    "officialText": "Be given information to make informed choices about his healthcare and treatment options and/or to give informed consent, in terms and in a language that he understands.",
+    "jurisdictions": [
+      "KP"
+    ],
+    "source": {
+      "title": "Minimum Service Delivery Standards for Hospitals (50+ beds), Annexure P",
+      "publisher": "Khyber Pakhtunkhwa Health Care Commission",
+      "url": "https://hcc.kp.gov.pk/wp-content/uploads/2026/02/MSDS-for-Hospitals-50-above-Beds-Ed-1-Rev-1.pdf",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "This source is the KP HCC standard for hospitals with 50 beds and above. Confirm the standard applicable to the particular facility.",
+      "ur": "یہ چارٹر کے پی ہیلتھ کیئر کمیشن کے مخصوص معیار سے لیا گیا ہے؛ متعلقہ ہسپتال کی قسم اور لاگو معیار دیکھیں۔"
+    },
+    "institutions": [
+      "hospital"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "health",
+    "keywords": [
+      "patient rights",
+      "hospital rights",
+      "patient privacy",
+      "medical records",
+      "informed consent",
+      "emergency care",
+      "mareez ke huqooq",
+      "مریض کے حقوق",
+      "علاج",
+      "رازداری",
+      "طبی ریکارڈ"
+    ]
+  },
+  {
+    "id": "hospital-patient-rights-punjab",
+    "title": {
+      "en": "THQ Hospital Chishtian: patient rights",
+      "ur": "پنجاب کے سرکاری ہسپتال: مریض کے حقوق"
+    },
+    "summary": {
+      "en": "The cited Punjab government hospital publishes patient rights covering access to registration help, appropriate care, staff identification, understandable treatment information, informed consent and respect for patients. This is the cited hospital’s published charter, not a verified province-wide rule.",
+      "ur": "پنجاب کے سرکاری ہسپتال کی مریض حقوق کی معلومات میں رجسٹریشن مدد، مناسب علاج، عملے کی شناخت، قابلِ فہم طبی معلومات، باخبر رضامندی اور مریض کے احترام کے حقوق درج ہیں۔"
+    },
+    "sayToOfficer": {
+      "en": "Please guide me according to the applicable law and published procedure.",
+      "ur": "براہِ کرم متعلقہ قانون اور شائع شدہ طریقۂ کار کے مطابق میری رہنمائی کریں۔"
+    },
+    "exceptions": [],
+    "reference": {
+      "law": "THQ Hospital Chishtian, Government of Punjab",
+      "provision": "Official hospital patient-rights guidance"
+    },
+    "officialText": "Health, well-being and safety.",
+    "jurisdictions": [
+      "PB"
+    ],
+    "source": {
+      "title": "Patients’ Rights",
+      "publisher": "THQ Hospital Chishtian / Government of Punjab",
+      "url": "https://www.thqcht.punjab.gov.pk/patientrights",
+      "accessed": "2026-12-23"
+    },
+    "lastVerified": "2026-12-23",
+    "verification": {
+      "status": "source-verified",
+      "note": "The cited official source was checked for this summary. The plain-language explanation is not lawyer-reviewed; check local rules and current notices before relying on procedure."
+    },
+    "kind": "procedure",
+    "guidance": {
+      "en": "This source is the published patient-rights page of THQ Hospital Chishtian. Do not assume it establishes identical procedures at every Punjab facility.",
+      "ur": "یہ درج شدہ سرکاری ہسپتال کی شائع کردہ مریض حقوق کی معلومات ہیں۔ متعلقہ صوبائی قواعد اور ہسپتال چارٹر کی تصدیق کریں۔"
+    },
+    "institutions": [
+      "hospital"
+    ],
+    "situations": [
+      "office",
+      "report"
+    ],
+    "category": "health",
+    "keywords": [
+      "punjab hospital",
+      "patient rights punjab",
+      "hospital complaint",
+      "patient consent",
+      "mareez",
+      "مریض",
+      "پنجاب ہسپتال"
+    ]
+  }
+]
